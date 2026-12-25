@@ -1,6 +1,6 @@
 # After ECPR cannulation
 
-A case simulator that teaches emergency and ICU physicians to manage problems after ECPR cannulation on femoral VA ECMO. Five cases, typed answers, a monitor that responds.
+A case simulator that teaches emergency and ICU physicians to manage problems after ECPR cannulation on femoral VA ECMO. Six modules and a timed mixed final case, typed answers, a monitor that responds.
 
 It is a plain static site: no build step, no server, no accounts. Open `index.html`, or host the folder anywhere.
 
